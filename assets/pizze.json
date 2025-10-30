@@ -1,0 +1,207 @@
+[
+    {
+        "id": 1,
+        "nome": "Margherita",
+        "ingredienti": "Pomodoro, mozzarella, basilico",
+        "prezzo": 6.00,
+        "categoria": "Pizze",
+        "immagine": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=80",
+        "badge": "🔥 CLASSICA"
+    },
+    {
+        "id": 2,
+        "nome": "Diavola",
+        "ingredienti": "Pomodoro, mozzarella, salame piccante",
+        "prezzo": 7.00,
+        "categoria": "Pizze",
+        "immagine": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=800&q=80",
+        "badge": "🌶️ PICCANTE"
+    },
+    {
+        "id": 3,
+        "nome": "Capricciosa",
+        "ingredienti": "Pomodoro, mozzarella, prosciutto cotto, funghi, carciofi, olive",
+        "prezzo": 8.00,
+        "categoria": "Pizze",
+        "immagine": "https://images.unsplash.com/photo-1595708684082-a173bb3a06c5?w=800&q=80",
+        "badge": "⭐ COMPLETA"
+    },
+    {
+        "id": 4,
+        "nome": "Quattro Stagioni",
+        "ingredienti": "Pomodoro, mozzarella, funghi, carciofi, prosciutto cotto, olive",
+        "prezzo": 8.50,
+        "categoria": "Pizze",
+        "immagine": "https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=800&q=80",
+        "badge": "🍄 PREMIUM"
+    },
+    {
+        "id": 5,
+        "nome": "Bufalina",
+        "ingredienti": "Pomodoro, mozzarella di bufala, basilico",
+        "prezzo": 8.00,
+        "categoria": "Pizze",
+        "immagine": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80",
+        "badge": "🧀 GOURMET"
+    },
+    {
+        "id": 6,
+        "nome": "Vegetariana",
+        "ingredienti": "Pomodoro, mozzarella, verdure grigliate",
+        "prezzo": 7.50,
+        "categoria": "Pizze",
+        "immagine": "https://images.unsplash.com/photo-1627308595171-d1b5d67129c4?w=800&q=80",
+        "badge": "🌱 VEGGIE"
+    },
+    {
+        "id": 7,
+        "nome": "Tonno e Cipolla",
+        "ingredienti": "Pomodoro, mozzarella, tonno, cipolla",
+        "prezzo": 7.50,
+        "categoria": "Pizze",
+        "immagine": "https://images.unsplash.com/photo-1594007654729-407eedc4be65?w=800&q=80"
+    },
+    {
+        "id": 8,
+        "nome": "Frutti di Mare",
+        "ingredienti": "Pomodoro, mozzarella, frutti di mare",
+        "prezzo": 9.00,
+        "categoria": "Pizze",
+        "immagine": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&q=80",
+        "badge": "🦐 MARE"
+    },
+    {
+        "id": 9,
+        "nome": "Quattro Formaggi",
+        "ingredienti": "Mozzarella, gorgonzola, fontina, parmigiano",
+        "prezzo": 8.50,
+        "categoria": "Pizze",
+        "immagine": "https://images.unsplash.com/photo-1548369937-47519962c11a?w=800&q=80",
+        "badge": "🧀 4 FORMAGGI"
+    },
+    {
+        "id": 10,
+        "nome": "Prosciutto e Funghi",
+        "ingredienti": "Pomodoro, mozzarella, prosciutto cotto, funghi",
+        "prezzo": 7.50,
+        "categoria": "Pizze",
+        "immagine": "https://images.unsplash.com/photo-1590947132387-155cc02f3212?w=800&q=80"
+    },
+    {
+        "id": 11,
+        "nome": "Focaccia Classica",
+        "ingredienti": "Olio EVO, rosmarino, sale grosso",
+        "prezzo": 4.50,
+        "categoria": "Focacce",
+        "immagine": "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=800&q=80",
+        "badge": "🥖 TRADIZIONALE"
+    },
+    {
+        "id": 12,
+        "nome": "Focaccia Pomodorini",
+        "ingredienti": "Pomodorini freschi, origano, olio EVO",
+        "prezzo": 5.50,
+        "categoria": "Focacce",
+        "immagine": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&q=80",
+        "badge": "🍅 FRESCA"
+    },
+    {
+        "id": 13,
+        "nome": "Focaccia Mortadella",
+        "ingredienti": "Mortadella IGP, stracchino, pistacchi",
+        "prezzo": 6.50,
+        "categoria": "Focacce",
+        "immagine": "https://images.unsplash.com/photo-1509722747041-616f39b57569?w=800&q=80",
+        "badge": "⭐ GOURMET"
+    },
+    {
+        "id": 14,
+        "nome": "Puccia Caprese",
+        "ingredienti": "Mozzarella, pomodoro fresco, basilico",
+        "prezzo": 5.00,
+        "categoria": "Focacce",
+        "immagine": "https://images.unsplash.com/photo-1621852004158-f3bc188ace2d?w=800&q=80",
+        "badge": "🧀 PUGLIESE"
+    },
+    {
+        "id": 15,
+        "nome": "Focaccia Burrata e Crudo",
+        "ingredienti": "Burrata pugliese, prosciutto crudo, rucola",
+        "prezzo": 7.50,
+        "categoria": "Focacce",
+        "immagine": "https://images.unsplash.com/photo-1608835289852-7add40f974e7?w=800&q=80",
+        "badge": "💎 PREMIUM"
+    },
+    {
+        "id": 16,
+        "nome": "Bruschette Miste",
+        "ingredienti": "3 bruschette: pomodoro, funghi, melanzane",
+        "prezzo": 6.00,
+        "categoria": "Antipasti",
+        "immagine": "https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=800&q=80",
+        "badge": "🔥 ASSAGGIO"
+    },
+    {
+        "id": 17,
+        "nome": "Fritto Misto",
+        "ingredienti": "Crocchè, panzerotti, olive ascolane, arancini",
+        "prezzo": 8.00,
+        "categoria": "Antipasti",
+        "immagine": "https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?w=800&q=80",
+        "badge": "🍟 CROCCANTE"
+    },
+    {
+        "id": 18,
+        "nome": "Tagliere Pugliese",
+        "ingredienti": "Salumi e formaggi locali, taralli, pane casereccio",
+        "prezzo": 12.00,
+        "categoria": "Antipasti",
+        "immagine": "https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=800&q=80",
+        "badge": "⭐ TRADIZIONE"
+    },
+    {
+        "id": 19,
+        "nome": "Parmigiana di Melanzane",
+        "ingredienti": "Melanzane, pomodoro, mozzarella, parmigiano, basilico",
+        "prezzo": 7.50,
+        "categoria": "Antipasti",
+        "immagine": "https://images.unsplash.com/photo-1633964913295-ceb43826e36c?w=800&q=80",
+        "badge": "🍆 HOMEMADE"
+    },
+    {
+        "id": 20,
+        "nome": "Burrata con Pomodorini",
+        "ingredienti": "Burrata pugliese, pomodorini, basilico, olio EVO",
+        "prezzo": 8.50,
+        "categoria": "Antipasti",
+        "immagine": "https://images.unsplash.com/photo-1587440871875-191322ee64b0?w=800&q=80",
+        "badge": "🧀 FRESCO"
+    },
+    {
+        "id": 21,
+        "nome": "Calzone Classico",
+        "ingredienti": "Pomodoro, mozzarella, prosciutto cotto, funghi (ripieno)",
+        "prezzo": 7.00,
+        "categoria": "Calzone",
+        "immagine": "https://images.unsplash.com/photo-1593504049359-74330189a345?w=800&q=80",
+        "badge": "🥙 FARCITO"
+    },
+    {
+        "id": 22,
+        "nome": "Calzone Ricotta e Salame",
+        "ingredienti": "Ricotta, salame piccante, mozzarella (ripieno)",
+        "prezzo": 7.50,
+        "categoria": "Calzone",
+        "immagine": "https://images.unsplash.com/photo-1601924582970-9238bcb495d9?w=800&q=80",
+        "badge": "🌶️ SAPORITO"
+    },
+    {
+        "id": 23,
+        "nome": "Calzone Vegetariano",
+        "ingredienti": "Verdure grigliate, mozzarella, ricotta (ripieno)",
+        "prezzo": 7.00,
+        "categoria": "Calzone",
+        "immagine": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=800&q=80",
+        "badge": "🌱 VEGGIE"
+    }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "id": 1,
+    "nome": "Tiramisù",
+    "descrizione": "Classico al mascarpone e caffè",
+    "prezzo": 5.00,
+    "categoria": "Dessert",
+    "tipo": "al cucchiaio",
+    "badge": "⭐ Il più amato",
+    "immagine": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&q=80"
+  },
+  {
+    "id": 2,
+    "nome": "Panna Cotta",
+    "descrizione": "Con coulis di frutti di bosco",
+    "prezzo": 4.50,
+    "categoria": "Dessert",
+    "tipo": "al cucchiaio",
+    "immagine": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80"
+  },
+  {
+    "id": 3,
+    "nome": "Cheesecake",
+    "descrizione": "New York style ai frutti di bosco",
+    "prezzo": 5.50,
+    "categoria": "Dessert",
+    "tipo": "torta",
+    "badge": "🍰 Premium",
+    "immagine": "https://images.unsplash.com/photo-1533134486753-c833f0ed4866?w=400&q=80"
+  },
+  {
+    "id": 4,
+    "nome": "Torta al Cioccolato",
+    "descrizione": "Fondente con cuore morbido",
+    "prezzo": 5.00,
+    "categoria": "Dessert",
+    "tipo": "torta",
+    "badge": "🍫 Fondente",
+    "immagine": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80"
+  },
+  {
+    "id": 5,
+    "nome": "Gelato Artigianale",
+    "descrizione": "2 gusti a scelta",
+    "prezzo": 4.00,
+    "categoria": "Dessert",
+    "tipo": "gelato",
+    "badge": "🍨 Artigianale",
+    "immagine": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&q=80"
+  },
+  {
+    "id": 6,
+    "nome": "Cannolo Siciliano",
+    "descrizione": "Ricotta fresca e gocce di cioccolato",
+    "prezzo": 4.50,
+    "categoria": "Dessert",
+    "tipo": "tradizionale",
+    "badge": "🇮🇹 Siciliano",
+    "immagine": "https://images.unsplash.com/photo-1606313564016-91fa2211f24d?w=400&q=80"
+  },
+  {
+    "id": 7,
+    "nome": "Profiteroles",
+    "descrizione": "Bignè ripieni con cioccolato caldo",
+    "prezzo": 5.50,
+    "categoria": "Dessert",
+    "tipo": "tradizionale",
+    "immagine": "https://images.unsplash.com/photo-1619985632461-f33748ef8f3e?w=400&q=80"
+  },
+  {
+    "id": 8,
+    "nome": "Crème Brûlée",
+    "descrizione": "Crema catalana con zucchero caramellato",
+    "prezzo": 5.00,
+    "categoria": "Dessert",
+    "tipo": "al cucchiaio",
+    "badge": "🔥 Caramellato",
+    "immagine": "https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=400&q=80"
+  },
+  {
+    "id": 9,
+    "nome": "Sbriciolata Nutella",
+    "descrizione": "Con nocciole tostate",
+    "prezzo": 4.50,
+    "categoria": "Dessert",
+    "tipo": "torta",
+    "badge": "😍 Nutella",
+    "immagine": "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&q=80"
+  },
+  {
+    "id": 10,
+    "nome": "Affogato al Caffè",
+    "descrizione": "Gelato alla vaniglia con espresso caldo",
+    "prezzo": 4.00,
+    "categoria": "Dessert",
+    "tipo": "gelato",
+    "badge": "☕ Caffè",
+    "immagine": "https://images.unsplash.com/photo-1514066558159-fc8c737ef259?w=400&q=80"
+  },
+  {
+    "id": 11,
+    "nome": "Crostatina",
+    "descrizione": "Marmellata di albicocche fatta in casa",
+    "prezzo": 3.50,
+    "categoria": "Dessert",
+    "tipo": "tradizionale",
+    "immagine": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=400&q=80"
+  },
+  {
+    "id": 12,
+    "nome": "Sorbetto al Limone",
+    "descrizione": "Limoni di Sorrento IGP",
+    "prezzo": 3.50,
+    "categoria": "Dessert",
+    "tipo": "gelato",
+    "badge": "🍋 Fresco",
+    "immagine": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80"
+  }
+]
+

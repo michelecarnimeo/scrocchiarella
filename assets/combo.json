@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "nome": "Combo Classica",
+    "descrizione": "Pizza Margherita + Bibita (33cl) + Patatine",
+    "immagine": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&q=80",
+    "prezzoOriginale": 12.50,
+    "prezzoCombo": 9.90,
+    "badge": "🔥 Risparmi €2.60",
+    "categoria": "Combo",
+    "items": [
+      { "tipo": "pizza", "nome": "Margherita", "prezzo": 7.50 },
+      { "tipo": "bevanda", "nome": "Coca-Cola 33cl", "prezzo": 2.50 },
+      { "tipo": "contorno", "nome": "Patatine Fritte", "prezzo": 2.50 }
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Combo Marinara",
+    "descrizione": "Pizza Marinara + Birra (33cl) + Bruschetta",
+    "immagine": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80",
+    "prezzoOriginale": 13.00,
+    "prezzoCombo": 10.50,
+    "badge": "🔥 Risparmi €2.50",
+    "categoria": "Combo",
+    "items": [
+      { "tipo": "pizza", "nome": "Marinara", "prezzo": 6.50 },
+      { "tipo": "bevanda", "nome": "Birra 33cl", "prezzo": 3.50 },
+      { "tipo": "antipasto", "nome": "Bruschetta", "prezzo": 3.00 }
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Combo Diavola",
+    "descrizione": "Pizza Diavola + Birra (66cl) + Alette Piccanti",
+    "immagine": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=800&q=80",
+    "prezzoOriginale": 16.50,
+    "prezzoCombo": 13.90,
+    "badge": "🔥 Risparmi €2.60",
+    "categoria": "Combo",
+    "items": [
+      { "tipo": "pizza", "nome": "Diavola", "prezzo": 8.50 },
+      { "tipo": "bevanda", "nome": "Birra 66cl", "prezzo": 5.00 },
+      { "tipo": "antipasto", "nome": "Alette Piccanti", "prezzo": 3.00 }
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Combo Vegetariana",
+    "descrizione": "Pizza Vegetariana + Acqua (50cl) + Insalata Mista",
+    "immagine": "https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=800&q=80",
+    "prezzoOriginale": 14.00,
+    "prezzoCombo": 11.50,
+    "badge": "🔥 Risparmi €2.50",
+    "categoria": "Combo",
+    "items": [
+      { "tipo": "pizza", "nome": "Vegetariana", "prezzo": 8.00 },
+      { "tipo": "bevanda", "nome": "Acqua 50cl", "prezzo": 2.00 },
+      { "tipo": "contorno", "nome": "Insalata Mista", "prezzo": 4.00 }
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Combo Quattro Formaggi",
+    "descrizione": "Pizza 4 Formaggi + Vino Rosso (calice) + Focaccia",
+    "immagine": "https://images.unsplash.com/photo-1571407970349-bc81e7e96c47?w=800&q=80",
+    "prezzoOriginale": 15.50,
+    "prezzoCombo": 12.90,
+    "badge": "🔥 Risparmi €2.60",
+    "categoria": "Combo",
+    "items": [
+      { "tipo": "pizza", "nome": "Quattro Formaggi", "prezzo": 9.00 },
+      { "tipo": "bevanda", "nome": "Vino Rosso (calice)", "prezzo": 4.00 },
+      { "tipo": "contorno", "nome": "Focaccia", "prezzo": 2.50 }
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Combo Famiglia",
+    "descrizione": "2 Pizze Margherita + 4 Bibite + Patatine XL",
+    "immagine": "https://images.unsplash.com/photo-1590534247854-e973c8b8b55f?w=800&q=80",
+    "prezzoOriginale": 28.00,
+    "prezzoCombo": 22.90,
+    "badge": "🔥 Risparmi €5.10",
+    "categoria": "Combo",
+    "items": [
+      { "tipo": "pizza", "nome": "2x Margherita", "prezzo": 15.00 },
+      { "tipo": "bevanda", "nome": "4x Bibita 33cl", "prezzo": 10.00 },
+      { "tipo": "contorno", "nome": "Patatine XL", "prezzo": 3.00 }
+    ]
+  }
+]
+

@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "nome": "Coca-Cola",
+    "descrizione": "33cl",
+    "prezzo": 2.50,
+    "categoria": "Bevande",
+    "tipo": "analcolica",
+    "immagine": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=400&q=80"
+  },
+  {
+    "id": 2,
+    "nome": "Coca-Cola Zero",
+    "descrizione": "33cl",
+    "prezzo": 2.50,
+    "categoria": "Bevande",
+    "tipo": "analcolica",
+    "immagine": "https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=400&q=80"
+  },
+  {
+    "id": 3,
+    "nome": "Fanta",
+    "descrizione": "33cl",
+    "prezzo": 2.50,
+    "categoria": "Bevande",
+    "tipo": "analcolica",
+    "immagine": "https://images.unsplash.com/photo-1624517452488-04869289c4ca?w=400&q=80"
+  },
+  {
+    "id": 4,
+    "nome": "Sprite",
+    "descrizione": "33cl",
+    "prezzo": 2.50,
+    "categoria": "Bevande",
+    "tipo": "analcolica",
+    "immagine": "https://images.unsplash.com/photo-1625772452859-1c03d5bf1137?w=400&q=80"
+  },
+  {
+    "id": 5,
+    "nome": "Acqua Naturale",
+    "descrizione": "50cl",
+    "prezzo": 1.50,
+    "categoria": "Bevande",
+    "tipo": "acqua",
+    "immagine": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=400&q=80"
+  },
+  {
+    "id": 6,
+    "nome": "Acqua Frizzante",
+    "descrizione": "50cl",
+    "prezzo": 1.50,
+    "categoria": "Bevande",
+    "tipo": "acqua",
+    "immagine": "https://images.unsplash.com/photo-1523362628745-0c100150b504?w=400&q=80"
+  },
+  {
+    "id": 7,
+    "nome": "Birra Moretti",
+    "descrizione": "33cl",
+    "prezzo": 3.50,
+    "categoria": "Bevande",
+    "tipo": "alcolica",
+    "badge": "🍺 Italiana",
+    "immagine": "https://images.unsplash.com/photo-1608270586620-248524c67de9?w=400&q=80"
+  },
+  {
+    "id": 8,
+    "nome": "Birra Peroni",
+    "descrizione": "33cl",
+    "prezzo": 3.50,
+    "categoria": "Bevande",
+    "tipo": "alcolica",
+    "immagine": "https://images.unsplash.com/photo-1535958636474-b021ee887b13?w=400&q=80"
+  },
+  {
+    "id": 9,
+    "nome": "Birra Ichnusa",
+    "descrizione": "33cl",
+    "prezzo": 3.50,
+    "categoria": "Bevande",
+    "tipo": "alcolica",
+    "badge": "🌊 Sarda",
+    "immagine": "https://images.unsplash.com/photo-1618183479302-1e0aa382c36b?w=400&q=80"
+  },
+  {
+    "id": 10,
+    "nome": "Birra Corona",
+    "descrizione": "33cl",
+    "prezzo": 4.00,
+    "categoria": "Bevande",
+    "tipo": "alcolica",
+    "immagine": "https://images.unsplash.com/photo-1595981234058-c96c6d921d60?w=400&q=80"
+  },
+  {
+    "id": 11,
+    "nome": "Vino Rosso (calice)",
+    "descrizione": "Chianti DOCG",
+    "prezzo": 4.00,
+    "categoria": "Bevande",
+    "tipo": "alcolica",
+    "badge": "🍷 Premium",
+    "immagine": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=400&q=80"
+  },
+  {
+    "id": 12,
+    "nome": "Vino Bianco (calice)",
+    "descrizione": "Vermentino DOC",
+    "prezzo": 4.00,
+    "categoria": "Bevande",
+    "tipo": "alcolica",
+    "badge": "🍷 Premium",
+    "immagine": "https://images.unsplash.com/photo-1547595628-c61a29f496f0?w=400&q=80"
+  },
+  {
+    "id": 13,
+    "nome": "Prosecco (calice)",
+    "descrizione": "DOC Treviso",
+    "prezzo": 4.50,
+    "categoria": "Bevande",
+    "tipo": "alcolica",
+    "badge": "✨ Bollicine",
+    "immagine": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?w=400&q=80"
+  },
+  {
+    "id": 14,
+    "nome": "Succo d'Arancia",
+    "descrizione": "25cl - 100% frutta",
+    "prezzo": 3.00,
+    "categoria": "Bevande",
+    "tipo": "analcolica",
+    "badge": "🍊 Fresco",
+    "immagine": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400&q=80"
+  },
+  {
+    "id": 15,
+    "nome": "Succo di Pesca",
+    "descrizione": "25cl - 100% frutta",
+    "prezzo": 3.00,
+    "categoria": "Bevande",
+    "tipo": "analcolica",
+    "immagine": "https://images.unsplash.com/photo-1610970881699-44a5587cabec?w=400&q=80"
+  },
+  {
+    "id": 16,
+    "nome": "Tè Freddo Limone",
+    "descrizione": "33cl",
+    "prezzo": 2.50,
+    "categoria": "Bevande",
+    "tipo": "analcolica",
+    "immagine": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80"
+  },
+  {
+    "id": 17,
+    "nome": "Tè Freddo Pesca",
+    "descrizione": "33cl",
+    "prezzo": 2.50,
+    "categoria": "Bevande",
+    "tipo": "analcolica",
+    "immagine": "https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?w=400&q=80"
+  }
+]
+
